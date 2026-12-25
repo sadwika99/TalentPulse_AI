@@ -1,0 +1,53 @@
+source_url,job_title,company,location,experience,skills,responsibilities,analysis,scraped_at
+https://indeed.com/jobs?q=python+developer,Jr Python Developer,Veracity Software,"Iselin, NJ 08830",3+ years,Python; Java; HTML; Django,"Whether through mentorship programs, skill-building workshops, or access to cutting-edge technologies, we empower you to reach new heights and unlock your full…; We are seeking an experienced **Python** **Developer** with 3+ years of expertise in designing, developing, and maintaining scalable applications.","{
+  ""job_title"": ""Jr Python Developer"",
+  ""company"": ""Veracity Software"",
+  ""location"": ""Iselin, NJ 08830"",
+  ""experience"": ""3+ years"",
+  ""skills"": [
+    ""Python"",
+    ""Java"",
+    ""HTML"",
+    ""Django""
+  ],
+  ""responsibilities"": [
+    ""|     |"",
+    ""Whether through mentorship programs, skill-building workshops, or access to cutting-edge technologies, we empower you to reach new heights and unlock your full…"",
+    ""View all [Veracity Software jobs in Iselin, NJ](https://www.indeed.com/q-veracity-software-l-iselin,-nj-jobs.html) \\- [Iselin jobs](https://www.indeed.com/l-iselin,-nj-jobs.html) \\- [Junior Python Developer jobs in Iselin, NJ](https://www.indeed.com/q-junior-python-developer-l-iselin,-nj-jobs.html)"",
+    ""Salary Search: [Jr Python Developer salaries](https://www.indeed.com/career/salaries/Junior%20Python%20Developer/Iselin,%20NJ?campaignid=serp-more&fromjk=e9c3bc0666e56209&from=serp-more)"",
+    ""|     |"",
+    ""We are seeking an experienced **Python** **Developer** with 3+ years of expertise in designing, developing, and maintaining scalable applications."",
+    ""View all [JPLoft jobs in Denver, CO](https://www.indeed.com/q-jploft-l-denver,-co-jobs.html) \\- [Denver jobs](https://www.indeed.com/l-denver,-co-jobs.html)"",
+    ""Salary Search: [Python Developer salaries in Denver, CO](https://www.indeed.com/career/python-developer/salaries/Denver--CO?campaignid=serp-more&fromjk=677a38ca1e7f2c83&from=serp-more)""
+  ],
+  ""job_type"": null
+}",2026-11-21T23:45:46
+https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,"Hyderabad, Telangana",3+ years,"SQL; Advanced SQL; Visualization Tools (Looker; PLX; etc.); Excel / Spreadsheet; Presentations; Geographic Information Systems (Maps); Excel; Data Analysis; Visualization Tools (Looker, PLX, etc.)","Write and modify SQL scripts to extract, manipulate, and analyze data.; Build and update dashboards to visualize data and ensure accuracy.; Verify data accuracy, identify mismatches, and perform quality control checks.; Analyze data to identify trends, discrepancies, and insights, and provide explanations.; Communicate findings, updates, and challenges through documents and reports.; Collaborate with business analysts, engineers, and operations teams to understand requirements and provide updates.","{
+  ""job_title"": ""Data Analyst"",
+  ""company"": ""Wipro Limited"",
+  ""location"": ""Hyderabad, Telangana"",
+  ""experience"": ""3+ years"",
+  ""skills"": [
+    ""SQL"",
+    ""Advanced SQL"",
+    ""Visualization Tools (Looker, PLX, etc.)"",
+    ""Excel / Spreadsheet"",
+    ""Presentations"",
+    ""Geographic Information Systems (Maps)"",
+    ""Excel"",
+    ""Data Analysis""
+  ],
+  ""responsibilities"": [
+    ""Write and modify SQL scripts to extract, manipulate, and analyze data."",
+    ""Build and update dashboards to visualize data and ensure accuracy."",
+    ""Verify data accuracy, identify mismatches, and perform quality control checks."",
+    ""Analyze data to identify trends, discrepancies, and insights, and provide explanations."",
+    ""Communicate findings, updates, and challenges through documents and reports."",
+    ""Collaborate with business analysts, engineers, and operations teams to understand requirements and provide updates.""
+  ],
+  ""job_type"": null,
+  ""source_page_type"": ""Individual job page""
+}",2026-11-22T19:01:55
+https://naukri.com/data-analyst-jobs,Data Analyst,Capgemini,"['Chennai', 'Delhi / NCR', 'Mumbai (All Areas)']",4-9 years,Analysis; Analytics; Data analysis; Data analytics; Data Visualization; Power Bi; SQL; Tableau,,"{""is_job_posting"": true, ""job_title"": ""Data Analyst"", ""company"": ""Capgemini"", ""location"": [""Chennai"", ""Delhi / NCR"", ""Mumbai (All Areas)""], ""country"": """", ""experience"": ""4-9 years"", ""job_type"": ""Hybrid"", ""posted_date"": ""2 weeks ago"", ""skills"": [""Analysis"", ""Analytics"", ""Data analysis"", ""Data analytics"", ""Data Visualization"", ""Power Bi"", ""SQL"", ""Tableau""], ""responsibilities"": [], ""source_url"": ""https://www.naukri.com/job-listings-data-analyst-capgemini-chennai-delhi-ncr-mumbai-all-areas-4-to-9-years-021225014173""}",2026-11-25T19:48:44+00:00
+https://naukri.com/cloud-engineer-jobs-in-india,"Staff Engineer, Cloud",Nagarro,Hyderabad,2-5 years,AWS; Cloud; Computation; Docker; Iaas; Integration; Microsoft Azure; SAAS,Maintain up-to-date technical documentation.,"{""is_job_posting"": true, ""job_title"": ""Staff Engineer, Cloud"", ""company"": ""Nagarro"", ""location"": ""Hyderabad"", ""country"": ""India"", ""experience"": ""2-5 years"", ""job_type"": """", ""posted_date"": ""3+ weeks ago"", ""skills"": [""AWS"", ""Cloud"", ""Computation"", ""Docker"", ""Iaas"", ""Integration"", ""Microsoft Azure"", ""SAAS""], ""responsibilities"": [""Maintain up-to-date technical documentation.""], ""source_url"": ""https://www.naukri.com/job-listings-staff-engineer-cloud-nagarro-software-pvt-ltd-hyderabad-2-to-5-years-291025502371""}",2026-11-25T19:56:38+00:00
+https://amazon.jobs/content/locations/india/bangalore,"Applied Scientist II, Amazon Smart Vehicles",Amazon,"Bengaluru, KA, IND",Not specified,Not specified,,"{""is_job_posting"": true, ""job_title"": ""Applied Scientist II, Amazon Smart Vehicles"", ""company"": ""Amazon"", ""location"": ""Bengaluru, KA, IND"", ""country"": ""India"", ""location_evidence"": ""Location\n\nBengaluru, KA, IND"", ""experience"": """", ""job_type"": """", ""posted_date"": ""11/25/2026"", ""skills"": [], ""responsibilities"": [], ""source_url"": ""https://www.amazon.jobs/jobs/10562883""}",2026-11-26T05:09:09+00:00

@@ -1,0 +1,32 @@
+skill,source_url,job_title,company,scraped_at
+Python,https://indeed.com/jobs?q=python+developer,Jr Python Developer,Veracity Software,2026-11-22T00:36:15
+Java,https://indeed.com/jobs?q=python+developer,Jr Python Developer,Veracity Software,2026-11-22T00:36:15
+HTML,https://indeed.com/jobs?q=python+developer,Jr Python Developer,Veracity Software,2026-11-22T00:36:15
+Django,https://indeed.com/jobs?q=python+developer,Jr Python Developer,Veracity Software,2026-11-22T00:36:15
+SQL,https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,2026-11-22T19:01:55
+Advanced SQL,https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,2026-11-22T19:01:55
+"Visualization Tools (Looker, PLX, etc.)",https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,2026-11-22T19:01:55
+Excel / Spreadsheet,https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,2026-11-22T19:01:55
+Presentations,https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,2026-11-22T19:01:55
+Geographic Information Systems (Maps),https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,2026-11-22T19:01:55
+Excel,https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,2026-11-22T19:01:55
+Data Analysis,https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,2026-11-22T19:01:55
+Visualization Tools (Looker,https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,2026-11-22T19:01:55
+PLX,https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,2026-11-22T19:01:55
+etc.),https://careers.wipro.com/job/Data-Analyst/200194-en_US,Data Analyst,Wipro Limited,2026-11-22T19:01:55
+Analysis,https://naukri.com/data-analyst-jobs,Data Analyst,Capgemini,2026-11-25T19:48:44+00:00
+Analytics,https://naukri.com/data-analyst-jobs,Data Analyst,Capgemini,2026-11-25T19:48:44+00:00
+Data analysis,https://naukri.com/data-analyst-jobs,Data Analyst,Capgemini,2026-11-25T19:48:44+00:00
+Data analytics,https://naukri.com/data-analyst-jobs,Data Analyst,Capgemini,2026-11-25T19:48:44+00:00
+Data Visualization,https://naukri.com/data-analyst-jobs,Data Analyst,Capgemini,2026-11-25T19:48:44+00:00
+Power Bi,https://naukri.com/data-analyst-jobs,Data Analyst,Capgemini,2026-11-25T19:48:44+00:00
+SQL,https://naukri.com/data-analyst-jobs,Data Analyst,Capgemini,2026-11-25T19:48:44+00:00
+Tableau,https://naukri.com/data-analyst-jobs,Data Analyst,Capgemini,2026-11-25T19:48:44+00:00
+AWS,https://naukri.com/cloud-engineer-jobs-in-india,"Staff Engineer, Cloud",Nagarro,2026-11-25T19:56:38+00:00
+Cloud,https://naukri.com/cloud-engineer-jobs-in-india,"Staff Engineer, Cloud",Nagarro,2026-11-25T19:56:38+00:00
+Computation,https://naukri.com/cloud-engineer-jobs-in-india,"Staff Engineer, Cloud",Nagarro,2026-11-25T19:56:38+00:00
+Docker,https://naukri.com/cloud-engineer-jobs-in-india,"Staff Engineer, Cloud",Nagarro,2026-11-25T19:56:38+00:00
+Iaas,https://naukri.com/cloud-engineer-jobs-in-india,"Staff Engineer, Cloud",Nagarro,2026-11-25T19:56:38+00:00
+Integration,https://naukri.com/cloud-engineer-jobs-in-india,"Staff Engineer, Cloud",Nagarro,2026-11-25T19:56:38+00:00
+Microsoft Azure,https://naukri.com/cloud-engineer-jobs-in-india,"Staff Engineer, Cloud",Nagarro,2026-11-25T19:56:38+00:00
+SAAS,https://naukri.com/cloud-engineer-jobs-in-india,"Staff Engineer, Cloud",Nagarro,2026-11-25T19:56:38+00:00

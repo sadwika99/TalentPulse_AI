@@ -1,0 +1,14 @@
+{
+  "ingested": {
+    "historical_2023_batch_1": "e712b4f22e123f3e71ff3c229832a47cb92085d5a48d7c54e89867dbc50b0a7a",
+    "historical_2023_batch_2": "bc16e0960384a0e824c6b93947988f60d251bb6ad8777b720d81fa204fb71afa",
+    "historical_2023_batch_3": "541c589285dc62ad644f898a808e59d9557ba9b20042fcac9189b1b471f9bb50",
+    "historical_2023_batch_4": "0d302583e51a27847f0a1cda0cd2fdb7d32360c4d4a4b0319f6f43282bca9418",
+    "historical_2023_batch_5": "9350582633702b7c9cc8d8632199aa9b25204004aa273b2370499763be8bfa16",
+    "historical_2023_batch_6": "fe58fa35320c820e52fd69b179195d35911dac677ec6a47d994a37afd077de01",
+    "firecrawl_snapshot_06c3cedde0c6915316db": "534dfdda3bf69756b3140f6c1e1d1f2bf77f50bb64e01285fdf805f9ae3616a4",
+    "firecrawl_snapshot_963c3efb080e8fc617a9": "6ac3a2e01cddf0897cb90daed1cb8d0c4afd2b43f8f232544556e4a91d71a454",
+    "firecrawl_snapshot_e72d7592197185bca5f9": "92947176488000b5f6b8b12417b5ad7bfc734366d763774b0f6d860bcd5fa324",
+    "firecrawl_snapshot_2573c0925cf08a0892ee": "4a1632efc9ab4500904ff40c5aec5c69df79bef51c243a4d61a847197c1dc62d"
+  }
+}

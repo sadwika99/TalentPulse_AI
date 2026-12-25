@@ -1,0 +1,19 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
+.env.*
+.vscode/
+.idea/
+*.db
+*.sqlite
+*.sqlite3
+# SQLite temporary files
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Runtime state
+data/memento_ingestion_state.json
